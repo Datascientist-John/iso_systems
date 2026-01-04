@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>Contact Us</h1>
+
+<form>
+    <label>Company Name</label>
+    <input type="text" required>
+
+    <label>Email</label>
+    <input type="email" required>
+
+    <label>Phone</label>
+    <input type="text">
+
+    <label>Service Required</label>
+    <select>
+        <option>ISO Certification</option>
+        <option>Food Safety</option>
+        <option>HSE</option>
+        <option>Training</option>
+        <option>Other</option>
+    </select>
+
+    <label>Message</label>
+    <textarea></textarea>
+
+    <button type="submit">Send</button>
+</form>
+
+</body>
+</html>
+5️⃣ css/style.css
+Copy code
+Css
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f8;
+    color: #333;
+}
+
+header {
+    background: #0b5ed7;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+nav {
+    background: #222;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+section {
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 10px;
+    display: inline-block;
+    width: 30%;
+}
+
+.btn {
+    background: #0b5ed7;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #0b5ed7;
+    color: white;
+    padding: 10px;
+    border: none;
+}
